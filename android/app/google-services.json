@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412944836417",
+    "project_id": "potatovalid-956c7",
+    "storage_bucket": "potatovalid-956c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412944836417:android:9295060a1db2487e38e3c0",
+        "android_client_info": {
+          "package_name": "com.example.potatovalid12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVX71onCXKd7R2LzXSveLU3S25ttJYH0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
